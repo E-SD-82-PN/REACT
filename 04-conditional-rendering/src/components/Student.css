@@ -1,0 +1,82 @@
+.student-card {
+  width: 300px;
+  padding: 2rem 1.5rem 1.5rem;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.student-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18);
+}
+
+.student-card__img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #4f46e5;
+}
+
+.student-card__name {
+  margin: 1rem 0 0.5rem;
+  font-size: 1.5rem;
+  color: #1f2937;
+}
+
+.student-card__badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #4f46e5;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.student-card__details {
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.student-card__details li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.6rem 0;
+  border-top: 1px solid #e5e7eb;
+  color: #374151;
+}
+
+.student-card__label {
+  font-weight: 600;
+  color: #6b7280;
+}
+
+/* Enrollment status */
+.status {
+  margin: 1rem 0 0;
+  font-weight: 600;
+}
+
+.status--enrolled {
+  color: #2563eb;
+}
+
+.status--graduated {
+  color: #16a34a;
+}
+
+/* Grade */
+.grade {
+  font-weight: 700;
+  color: #16a34a;
+}
+
+.grade--fail {
+  color: #dc2626;
+}
